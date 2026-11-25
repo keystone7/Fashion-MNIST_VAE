@@ -1,1 +1,1 @@
-# Fashion-MNIST VAE
+# Fashion-MNIST_VAE
