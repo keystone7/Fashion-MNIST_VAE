@@ -2,9 +2,9 @@ from torchvision.datasets import FashionMNIST
 from torchvision.transforms import ToTensor
 from torch.utils.data import DataLoader
 
-def make_dataloader():
-    dataset = FashionMNIST(root="data", train=True, download=True, transform=ToTensor())
-    loader = DataLoader(dataset, batch_size=64, shuffle=True, drop_last=True)
+def make_dataloader(train=True, batch_size=64):
+    dataset = FashionMNIST(root="data", train=train, download=True, transform=ToTensor())
+    loader = DataLoader(dataset, batch_size=batch_size, shuffle=train, drop_last=train)
     return loader
 
 if __name__ == "__main__":
